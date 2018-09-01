@@ -1,15 +1,18 @@
 # Hello Cebu City
 
 ## DAY1
-14:00-15:00 check in
+check in hotel
 <br>
-15:00-20:00 go to cebu city
+go to cebu city
 <br>
-dinner@
-
+dinner at ???
+<br>
+entertainment casino @ [waterfront cebu city hotel](http://www.waterfronthotels.com.ph/waterfront-cebu-city-hotel-and-casino/wcch-casino-filipino/)
 
 ## DAY2
 
 ## DAY3
+
+spa@
 
 ## DAY4
