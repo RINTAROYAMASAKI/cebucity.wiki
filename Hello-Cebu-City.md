@@ -1,8 +1,11 @@
 # Hello Cebu City
 
 ## DAY1
--15:00 check in
+14:00-15:00 check in
+<br>
 15:00-20:00 go to cebu city
+<br>
+dinner@
 
 
 ## DAY2
